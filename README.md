@@ -1,6 +1,8 @@
 # Quick_Reference-Notes-for-Learning-Golang-Fast
 快速學會Golang之速查筆記 - Alex Mux
 
+![sddefault.jpg](./IMAGES/sddefault.jpg)
+
 ---
 
 本文提供 PDF 版：[快速學會Golang之速查筆記-AlexMux_Liber.pdf](./快速學會Golang之速查筆記-AlexMux_Liber.pdf)
