@@ -3,7 +3,7 @@
 
 ---
 
-本文提供 PDF 版：[快速學會Golang之速查筆記 - Alex Mux_Liber.pdf](./"快速學會Golang之速查筆記 - Alex Mux_Liber.pdf")
+本文提供 PDF 版：[快速學會Golang之速查筆記-AlexMux_Liber.pdf](./快速學會Golang之速查筆記-AlexMux_Liber.pdf)
 
 以及 MarkDown 原始檔案：[mian.md](./main.md)
 
